@@ -1,6 +1,6 @@
 # Báo cáo Lab Day 17 — Agent Knowledge Base
 
-**Họ tên:** Ha Van Khanh Dat · **MSSV:** 2A202604074 · **Provider / model:** `LLM_PROVIDER=claude-cli`, `MODEL_STRONG=claude-sonnet-5-5`, `MODEL_FAST=claude-haiku-5-5`
+**Họ tên:** Hà Văn Khánh Đạt · **MSSV:** 2A202604074 · **Provider / model:** `LLM_PROVIDER=claude-cli`, `MODEL_STRONG=claude-sonnet-5-5`, `MODEL_FAST=claude-haiku-5-5`
 
 > Với `claude-cli`, token là **ước lượng** (`len/4`) và giá là placeholder trong `.env` (strong 2/10, fast 0.1/0.5 USD/1M). So sánh tương đối giữa các hệ thống vẫn hợp lệ; số tuyệt đối thì không.
 
